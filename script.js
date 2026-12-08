@@ -1,374 +1,426 @@
-// ==================== INTERNATIONALIZATION ====================
+// =========================================================
+// Ethan — Personal Site
+// =========================================================
+
+// ==================== TRANSLATIONS ====================
 const translations = {
     zh: {
-        // Hero
-        heroTitle: 'Designing <em>selfhood</em> with AI, <em>taste</em>, and <em>code</em>.',
-        heroIntro: 'Doula 是一名 2026 届毕业生，关注 AI 产品、用户研究、数据分析与技术创造，希望在技术与人文之间寻找新的表达方式。',
-        terminalMini: 'whoami → Doula · AI Product · User Research · Data',
+        metaTitle: 'Ethan — 产品经理',
+        metaDesc: 'Ethan 的个人主页。产品经理，在技术与人文的交叉点上，把复杂的技术变成好用的产品。',
 
-        // About
-        aboutTitle: '把 AI 当作<em>创造伙伴</em>，而不是黑箱工具。',
-        aboutQ1: 'Q: 你好！能介绍一下自己吗？',
-        aboutA1: 'A: 你好！我是一名26年应届毕业生，希望用AI探索更多可能,渴望成为一名学者，最近开始接触牢A和Web3',
-        aboutQ2: 'Q: 听起来你很喜欢使用AI解决问题,可以说说为什么吗？',
-        aboutA2: 'A: AI的发展以及基本能够替代大多数行业的内容,并且完成的工作基本可以达到80分,所以让AI作为员工,帮我们创造产品,实现idea是非常好的选择,所以要全面拥抱AI.',
-        aboutQ3: 'Q: 你的核心能力是什么？',
-        aboutA3: 'A: 从大语言模型到计算机视觉，从用户研究到数据分析，我在技术与人文的交叉点上寻找创新的可能性',
+        navAbout: '关于',
+        navJourney: '轨迹',
+        navWork: '项目',
+        navSkills: '能力',
+        navContact: '联系',
 
-        // Journey
-        journeyTitle: '从<em>地球信息</em>到<em>智能创造</em>。',
-        journeySubtitle: '一段从地理空间到人工智能的探索之旅，从理解地球到理解人类，从数据分析到产品创造。',
-        milestone1Title: '开启地球信息之旅',
-        milestone1Desc: '进入中国海洋大学，开始系统学习地球信息科学与技术，接触 GIS、遥感、GPS 等 3S 技术。',
-        milestone2Title: '探索数据与算法',
-        milestone2Desc: '深入学习数据处理、空间分析与可视化，开始接触机器学习和深度学习技术。',
-        milestone3Title: '拥抱 AI 时代',
-        milestone3Desc: '全面转向 AI 产品方向，学习大语言模型、计算机视觉，开始构建智能应用。',
-        milestone4Title: '产品与创造',
-        milestone4Desc: '专注于 AI 产品设计、用户研究与数据分析，探索技术与人文的交叉点。',
-        milestone5Title: '毕业与新起点',
-        milestone5Desc: '即将毕业，准备开启职业生涯，继续在 AI 领域探索创新与可能性。',
+        heroEyebrow: '产品经理 · 2026 届',
+        heroTitle: '把技术，<br>翻译成<em>体验</em>。',
+        heroLead: '我是 Ethan，一名即将毕业的产品经理。从大语言模型到计算机视觉，我在技术与人文的交叉点上，把复杂的技术变成好用的产品。',
+        heroCta1: '查看项目',
+        heroCta2: '认识我',
+        heroMeta1: '中国海洋大学',
+        heroMeta2: '地球信息科学与技术',
+        scrollHint: '向下滚动',
 
-        // Opinion
-        opinionText: '最好的产品<br>是技术与<em>人性</em>的<br>完美结合',
-        opinionCredit: '— WHAT I BELIEVE',
-        opinionExplanation: '技术是工具，人性是目的。只有当技术真正服务于人的需求、情感和价值时，产品才能超越功能本身，成为连接人与世界的桥梁。',
+        dossierRoleValue: '产品经理',
+        dossierClassValue: '2026 届',
+        dossierFocusValue: 'AI × 数据 × 体验',
+        dossierStatusValue: '寻找机会',
 
-        // Projects
-        projectsTitle: '精选项目',
-        project1Title: '智能量化交易系统',
-        project1Desc: '基于深度学习的决策交易系统, 实现选股,择时,策略优化功能。',
-        project2Title: 'SmartTrip',
-        project2Desc: '一款智能旅游规划助手APP,你只需要思考-去那,几人,时间, 就可以开始一场说走就走的旅行了。',
+        ticker1: '用户研究',
+        ticker2: 'AI 产品设计',
+        ticker3: '数据分析',
+        ticker4: '大语言模型',
+        ticker5: '计算机视觉',
+        ticker6: '跨团队协作',
+        ticker7: '敏捷交付',
+        ticker8: 'Prompt 工程',
 
-        // Skills
-        skillsTitle: '核心技能矩阵',
-        skill1Title: 'AI产品设计',
-        skill1Desc: '深度理解大语言模型（GPT-4、Claude）、计算机视觉、自然语言处理等前沿技术，将AI能力转化为用户价值',
+        aboutLabel: '关于 / ABOUT',
+        aboutHeadline: '把自己当作一款<em>产品</em>来迭代',
+        aboutLead: '26 年应届毕业生，地球信息科学与技术专业。相信 AI 不只是工具，更是这个时代重新定义产品的机会。',
+        fact1Label: '届别',
+        fact1Value: '2026 届',
+        fact2Label: '学校',
+        fact2Value: '中国海洋大学',
+        fact3Label: '专业',
+        fact3Value: '地球信息科学与技术',
+        interviewTitle: '一次自我访谈',
+        q1: '你好！能介绍一下自己吗？',
+        a1: '你好！我是一名 26 年应届毕业生，希望用 AI 探索更多可能，渴望成为一名学者，最近开始接触牢 A 和 Web3。',
+        q2: '听起来你很喜欢使用 AI 解决问题，可以说说为什么吗？',
+        a2: 'AI 的发展已经基本能够替代大多数行业的内容，并且完成的工作基本可以达到 80 分。所以让 AI 作为员工，帮我们创造产品、实现 idea，是非常好的选择——要全面拥抱 AI。',
+        q3: '你的核心能力是什么？',
+        a3: '从大语言模型到计算机视觉，从用户研究到数据分析，我在技术与人文的交叉点上寻找创新的可能性。',
+
+        journeyLabel: '轨迹 / JOURNEY',
+        journeyHeadline: '成长<em>轨迹</em>',
+        journeyEduTitle: '中国海洋大学',
+        journeyEduMajor: '地球信息科学与技术',
+        journeyEduDesc: '系统学习地球信息处理与 3S 技术。',
+        journeyTag: '教育',
+        journeyNextTitle: '下一站',
+        journeyNextDesc: '保持好奇，继续出发。',
+        journeyNextTag: '未来',
+
+        workLabel: '项目 / SELECTED WORK',
+        workHeadline: '做过的一些<em>尝试</em>',
+        work1Title: '智能量化交易系统',
+        work1Desc: '基于深度学习的决策交易系统，实现选股、择时、策略优化功能。',
+        p1t1: '深度学习',
+        p1t2: '量化交易',
+        p1t3: '策略优化',
+        work2Title: 'SmartTrip',
+        work2Desc: '一款智能旅游规划助手 APP。你只需要思考去哪、几人、时间，就可以开始一场说走就走的旅行。',
+        p2t1: 'AI 规划',
+        p2t2: '旅游助手',
+        p2t3: '智能推荐',
+
+        skillsLabel: '能力 / CAPABILITIES',
+        skillsHeadline: '我的<em>能力矩阵</em>',
+        skill1Title: 'AI 产品设计',
+        skill1Desc: '深度理解大语言模型（GPT-4、Claude）、计算机视觉、自然语言处理等前沿技术，将 AI 能力转化为用户价值。',
         skill2Title: '数据驱动决策',
-        skill2Desc: '精通SQL、Python数据分析，擅长A/B测试、用户行为分析，用数据指导产品优化',
+        skill2Desc: '精通 SQL、Python 数据分析，擅长 A/B 测试、用户行为分析，用数据指导产品优化。',
         skill3Title: '用户体验设计',
-        skill3Desc: '以用户为中心，熟练使用Figma进行原型设计，深入用户研究，打造直观优雅的产品体验',
+        skill3Desc: '以用户为中心，熟练使用 Figma 进行原型设计，深入用户研究，打造直观优雅的产品体验。',
         skill4Title: '敏捷项目管理',
-        skill4Desc: '熟练运用Scrum、看板等敏捷方法论，使用Jira管理项目，通过OKR推动目标达成',
+        skill4Desc: '熟练运用 Scrum、看板等敏捷方法论，使用 Jira 管理项目，通过 OKR 推动目标达成。',
         skill5Title: '跨团队协作',
-        skill5Desc: '连接技术、设计、运营等多个团队，推动高效协同，确保产品顺利落地',
+        skill5Desc: '连接技术、设计、运营等多个团队，推动高效协同，确保产品顺利落地。',
         skill6Title: '创新与战略',
-        skill6Desc: '持续关注AI前沿动态，探索产品创新机会，平衡用户价值与商业目标',
+        skill6Desc: '持续关注 AI 前沿动态，探索产品创新机会，平衡用户价值与商业目标。',
 
-        // Contact
-        contactTitle: 'Say Hi',
-        contactSubtitle: '期待与你一起探索 AI 的无限可能',
-        contactQuote: '"Stay hungry, stay foolish."',
+        beliefSide: '我所相信的',
+        beliefQuote: '最好的产品<br>是技术与人性的完美结合',
+        beliefDeco: '— what I believe',
 
-        // Modal
-        wechatModalTitle: '关注我的公众号',
-        wechatHint: '扫码关注我的公众号',
+        contactLabel: '联系 / CONTACT',
+        contactTitle: 'Say <em>Hi.</em>',
+        contactSub: '期待与你一起探索 AI 的无限可能。',
+        contactNote: '如果你也在思考 AI 能带来什么，或者只是想聊聊产品与想法，欢迎来信。',
+        contactQuote: '"Stay hungry, stay foolish."<br>— Steve Jobs',
+        contactEmailLabel: '邮箱',
+        contactBlogLabel: '博客',
+        contactWechatLabel: '公众号',
+        contactWechatValue: '扫码关注',
+        contactGithubLabel: 'GitHub',
 
-        // Footer
-        footer: '© 2026 Doula · Built with taste, code & AI'
+        footer: '© 2026 Ethan · Built with passion & AI',
+        footerTop: '回到顶部',
+        modalTitle: '关注我的公众号',
+        modalDesc: '扫码关注，一起聊聊 AI 与产品。'
     },
+
     en: {
-        // Hero
-        heroTitle: 'Designing <em>selfhood</em> with AI, <em>taste</em>, and <em>code</em>.',
-        heroIntro: 'Doula is a 2026 graduate focusing on AI products, user research, data analysis, and technical creation, seeking new expressions between technology and humanities.',
-        terminalMini: 'whoami → Doula · AI Product · User Research · Data',
+        metaTitle: 'Ethan — Product Manager',
+        metaDesc: 'Ethan — a product manager turning complex technology into experiences people love.',
 
-        // About
-        aboutTitle: 'We treat AI as a <em>creative collaborator</em>, not a black box.',
-        aboutQ1: 'Q: Hi! Could you introduce yourself?',
-        aboutA1: 'A: Hello! I\'m a 2026 graduate who hopes to explore more possibilities with AI, aspiring to become a scholar, recently started exploring AI and Web3',
-        aboutQ2: 'Q: It sounds like you enjoy using AI to solve problems. Can you tell me why?',
-        aboutA2: 'A: AI development has basically been able to replace content in most industries, and the work completed can basically reach 80 points, so letting AI work as an employee to help us create products and realize ideas is a very good choice, so we must fully embrace AI.',
-        aboutQ3: 'Q: What are your core competencies?',
-        aboutA3: 'A: From LLMs to computer vision, from user research to data analysis, I explore innovation at the intersection of technology and humanity',
+        navAbout: 'About',
+        navJourney: 'Journey',
+        navWork: 'Work',
+        navSkills: 'Skills',
+        navContact: 'Contact',
 
-        // Journey
-        journeyTitle: 'From <em>geoinformation</em> to <em>creative intelligence</em>.',
-        journeySubtitle: 'A journey from geographic space to artificial intelligence, from understanding the Earth to understanding humanity, from data analysis to product creation.',
-        milestone1Title: 'Beginning the Geoinformation Journey',
-        milestone1Desc: 'Entered Ocean University of China, began systematic study of geoinformation science and technology, learning GIS, remote sensing, GPS and other 3S technologies.',
-        milestone2Title: 'Exploring Data & Algorithms',
-        milestone2Desc: 'Deep dive into data processing, spatial analysis and visualization, started learning machine learning and deep learning technologies.',
-        milestone3Title: 'Embracing the AI Era',
-        milestone3Desc: 'Fully pivoted to AI product direction, learning large language models, computer vision, and building intelligent applications.',
-        milestone4Title: 'Product & Creation',
-        milestone4Desc: 'Focused on AI product design, user research and data analysis, exploring the intersection of technology and humanities.',
-        milestone5Title: 'Graduation & New Beginning',
-        milestone5Desc: 'About to graduate, preparing to start professional career, continuing to explore innovation and possibilities in the AI field.',
+        heroEyebrow: 'PRODUCT MANAGER · CLASS OF 2026',
+        heroTitle: 'Making tech<br><em>feel human</em>.',
+        heroLead: "I'm Ethan, a 2026 graduate and product manager. From large language models to computer vision, I work at the intersection of technology and humanity — turning complex technology into products people actually enjoy using.",
+        heroCta1: 'View Work',
+        heroCta2: 'About Me',
+        heroMeta1: 'Ocean University of China',
+        heroMeta2: 'Geoinformation Science & Technology',
+        scrollHint: 'Scroll',
 
-        // Opinion
-        opinionText: 'The Best Products<br>Are Perfect Harmony<br>of Tech & <em>Humanity</em>',
-        opinionCredit: '— WHAT I BELIEVE',
-        opinionExplanation: 'Technology is the tool, humanity is the purpose. Only when technology truly serves human needs, emotions and values can products transcend functionality and become bridges connecting people with the world.',
+        dossierRoleValue: 'Product Manager',
+        dossierClassValue: 'Class of 2026',
+        dossierFocusValue: 'AI × Data × Experience',
+        dossierStatusValue: 'Open to opportunities',
 
-        // Projects
-        projectsTitle: 'Featured Projects',
-        project1Title: 'Intelligent Quantitative Trading System',
-        project1Desc: 'A deep learning-based decision trading system that implements stock selection, timing, and strategy optimization functions.',
-        project2Title: 'SmartTrip',
-        project2Desc: 'An intelligent travel planning assistant APP. You only need to think about where to go, how many people, and when - and you can start a spontaneous trip.',
+        ticker1: 'User Research',
+        ticker2: 'AI Product Design',
+        ticker3: 'Data Analysis',
+        ticker4: 'Large Language Models',
+        ticker5: 'Computer Vision',
+        ticker6: 'Cross-team Collaboration',
+        ticker7: 'Agile Delivery',
+        ticker8: 'Prompt Engineering',
 
-        // Skills
-        skillsTitle: 'Core Competencies Matrix',
+        aboutLabel: 'ABOUT',
+        aboutHeadline: 'I treat myself like a <em>product</em>, always iterating',
+        aboutLead: 'A 2026 graduate in geoinformation science. I believe AI is more than a tool — it is a chance to redefine what products can be.',
+        fact1Label: 'Class',
+        fact1Value: 'Class of 2026',
+        fact2Label: 'School',
+        fact2Value: 'Ocean University of China',
+        fact3Label: 'Major',
+        fact3Value: 'Geoinformation Science & Technology',
+        interviewTitle: 'A Self-Interview',
+        q1: 'Hi! Could you introduce yourself?',
+        a1: "Hello! I'm a 2026 graduate hoping to explore more possibilities with AI. I aspire to become a scholar, and I've recently started exploring AI and Web3.",
+        q2: 'It sounds like you enjoy using AI to solve problems. Why is that?',
+        a2: 'AI can already cover most industries and deliver work that is roughly 80% of the way there. Treating AI as an employee to help us create products and realize ideas is a great choice — we should embrace AI fully.',
+        q3: 'What are your core capabilities?',
+        a3: 'From large language models to computer vision, from user research to data analysis, I look for innovation at the intersection of technology and humanity.',
+
+        journeyLabel: 'JOURNEY',
+        journeyHeadline: 'The road <em>so far</em>',
+        journeyEduTitle: 'Ocean University of China',
+        journeyEduMajor: 'Geoinformation Science and Technology',
+        journeyEduDesc: 'Studied geoinformation processing and 3S technology.',
+        journeyTag: 'Education',
+        journeyNextTitle: 'Next stop',
+        journeyNextDesc: 'Stay curious. Keep going.',
+        journeyNextTag: 'Next',
+
+        workLabel: 'SELECTED WORK',
+        workHeadline: 'Selected <em>work</em>',
+        work1Title: 'Intelligent Quantitative Trading System',
+        work1Desc: 'A deep-learning-based decision trading system with stock selection, market timing, and strategy optimization.',
+        p1t1: 'Deep Learning',
+        p1t2: 'Quant Trading',
+        p1t3: 'Strategy Optimization',
+        work2Title: 'SmartTrip',
+        work2Desc: 'An AI travel planning assistant app. Just decide where, with whom, and when — then take off.',
+        p2t1: 'AI Planning',
+        p2t2: 'Travel Assistant',
+        p2t3: 'Smart Recommendations',
+
+        skillsLabel: 'CAPABILITIES',
+        skillsHeadline: 'My <em>capability matrix</em>',
         skill1Title: 'AI Product Design',
-        skill1Desc: 'Deep understanding of LLMs (GPT-4, Claude), computer vision, NLP and other cutting-edge technologies, transforming AI capabilities into user value',
-        skill2Title: 'Data-Driven Decision',
-        skill2Desc: 'Proficient in SQL and Python data analysis, skilled in A/B testing and user behavior analysis, guiding product optimization with data',
+        skill1Desc: 'Deep understanding of LLMs (GPT-4, Claude), computer vision, and NLP — translating AI capabilities into user value.',
+        skill2Title: 'Data-Driven Decisions',
+        skill2Desc: 'Proficient in SQL and Python data analysis, A/B testing, and user behavior analysis, guiding product optimization with data.',
         skill3Title: 'User Experience Design',
-        skill3Desc: 'User-centered approach, proficient in Figma for prototyping, deep user research, crafting intuitive and elegant product experiences',
+        skill3Desc: 'User-centered and proficient in Figma prototyping, with deep user research to craft intuitive, elegant product experiences.',
         skill4Title: 'Agile Project Management',
-        skill4Desc: 'Skilled in Scrum, Kanban and other agile methodologies, using Jira for project management, driving goal achievement through OKR',
+        skill4Desc: 'Skilled in Scrum, Kanban, and other agile methodologies, managing projects with Jira and driving goals through OKRs.',
         skill5Title: 'Cross-team Collaboration',
-        skill5Desc: 'Connecting tech, design, operations and other teams, driving efficient collaboration, ensuring smooth product delivery',
+        skill5Desc: 'Connecting technology, design, and operations teams to drive efficient collaboration and smooth product delivery.',
         skill6Title: 'Innovation & Strategy',
-        skill6Desc: 'Continuously following AI frontier trends, exploring product innovation opportunities, balancing user value and business goals',
+        skill6Desc: 'Continuously following AI frontiers, exploring product innovation opportunities, and balancing user value with business goals.',
 
-        // Contact
-        contactTitle: 'Say Hi',
-        contactSubtitle: 'Looking forward to exploring the infinite possibilities of AI with you',
-        contactQuote: '"Stay hungry, stay foolish."',
+        beliefSide: 'WHAT I BELIEVE',
+        beliefQuote: 'The best products<br>are where technology meets humanity.',
+        beliefDeco: '— what I believe',
 
-        // Modal
-        wechatModalTitle: 'Follow My WeChat',
-        wechatHint: 'Scan to follow my WeChat official account',
+        contactLabel: 'CONTACT',
+        contactTitle: 'Say <em>Hi.</em>',
+        contactSub: "Let's explore the possibilities of AI together.",
+        contactNote: "If you're also thinking about what AI can bring — or simply want to talk products and ideas — my inbox is open.",
+        contactQuote: '"Stay hungry, stay foolish."<br>— Steve Jobs',
+        contactEmailLabel: 'Email',
+        contactBlogLabel: 'Blog',
+        contactWechatLabel: 'WeChat',
+        contactWechatValue: 'Scan to follow',
+        contactGithubLabel: 'GitHub',
 
-        // Footer
-        footer: '© 2026 Doula · Built with taste, code & AI'
+        footer: '© 2026 Ethan · Built with passion & AI',
+        footerTop: 'Back to top',
+        modalTitle: 'Follow my WeChat',
+        modalDesc: "Scan the code — let's talk AI and products."
     }
 };
 
+// ==================== LANGUAGE ====================
+const langButtons = document.querySelectorAll('.lang-option');
 let currentLang = 'zh';
 
-// ==================== LANGUAGE SWITCHING ====================
-function switchLanguage(lang) {
+function setLanguage(lang) {
+    const dict = translations[lang];
+    if (!dict) return;
+
     currentLang = lang;
     document.documentElement.setAttribute('data-lang', lang);
     document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en');
 
-    // Update all elements with data-i18n attribute
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
-        if (translations[lang][key]) {
-            el.innerHTML = translations[lang][key];
+        if (dict[key] !== undefined) {
+            el.innerHTML = dict[key];
         }
     });
 
-    // Save preference
-    localStorage.setItem('preferredLang', lang);
-}
-
-// Language toggle button
-document.addEventListener('DOMContentLoaded', () => {
-    const langToggle = document.getElementById('langToggle');
-    if (langToggle) {
-        langToggle.addEventListener('click', () => {
-            const newLang = currentLang === 'zh' ? 'en' : 'zh';
-            switchLanguage(newLang);
-        });
+    document.title = dict.metaTitle;
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+        metaDescription.setAttribute('content', dict.metaDesc);
     }
 
-    // Load saved language preference
-    const savedLang = localStorage.getItem('preferredLang') || 'zh';
-    if (savedLang !== 'zh') {
-        switchLanguage(savedLang);
-    }
-});
-
-// ==================== WECHAT MODAL ====================
-const wechatBtn = document.getElementById('wechatBtn');
-const wechatModal = document.getElementById('wechatModal');
-const wechatClose = document.querySelector('.wechat-modal-close');
-
-if (wechatBtn) {
-    wechatBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        wechatModal.classList.add('active');
+    langButtons.forEach(btn => {
+        const isActive = btn.dataset.lang === lang;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
     });
+
+    try {
+        localStorage.setItem('preferredLang', lang);
+    } catch (e) {
+        /* storage may be unavailable */
+    }
 }
 
-if (wechatClose) {
-    wechatClose.addEventListener('click', () => {
-        wechatModal.classList.remove('active');
-    });
-}
+langButtons.forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+});
 
-// Close modal when clicking outside
-if (wechatModal) {
-    wechatModal.addEventListener('click', (e) => {
-        if (e.target === wechatModal) {
-            wechatModal.classList.remove('active');
-        }
-    });
-}
-
-// Close modal with ESC key
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && wechatModal && wechatModal.classList.contains('active')) {
-        wechatModal.classList.remove('active');
+const savedLang = (() => {
+    try {
+        return localStorage.getItem('preferredLang');
+    } catch (e) {
+        return null;
     }
-});
+})();
 
-// ==================== SMOOTH SCROLL ====================
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            const headerOffset = 48;
-            const elementPosition = target.getBoundingClientRect().top;
-            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+setLanguage(savedLang === 'en' ? 'en' : 'zh');
 
-            window.scrollTo({
-                top: offsetPosition,
-                behavior: 'smooth'
-            });
-        }
-    });
-});
+// ==================== SCROLL UI ====================
+const header = document.getElementById('siteHeader');
+const progressBar = document.getElementById('progressBar');
+const navLinks = Array.from(document.querySelectorAll('.nav a'));
+const sections = Array.from(document.querySelectorAll('main > section'));
 
-// ==================== SCROLL ANIMATIONS ====================
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
+let scrollTicking = false;
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('fade-in-up');
-            observer.unobserve(entry.target);
-        }
-    });
-}, observerOptions);
+function updateScrollUI() {
+    const y = window.scrollY;
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollable > 0 ? Math.min(y / scrollable, 1) : 0;
 
-// Observe elements for fade-in animation
-window.addEventListener('load', () => {
-    const animatedElements = document.querySelectorAll('.section-header, .section-title, .hero-label, .hero-title, .hero-intro, .project-card, .skill-card, .gallery-item');
-    animatedElements.forEach(el => {
-        observer.observe(el);
-    });
-});
-
-// ==================== PARALLAX EFFECT ====================
-let ticking = false;
-
-function updateParallax() {
-    const scrolled = window.pageYOffset;
-
-    // Parallax for hero visual
-    const heroVisual = document.querySelector('.hero-visual');
-    if (heroVisual) {
-        const offset = scrolled * 0.3;
-        heroVisual.style.transform = `translateY(${offset}px)`;
+    header.classList.toggle('is-scrolled', y > 10);
+    if (progressBar) {
+        progressBar.style.transform = `scaleX(${progress})`;
     }
 
-    // Parallax for background images
-    const bgImages = document.querySelectorAll('.journey-bg-image, .opinion-bg, .contact-bg');
-    bgImages.forEach(img => {
-        const rect = img.getBoundingClientRect();
-        if (rect.top < window.innerHeight && rect.bottom > 0) {
-            const offset = (window.innerHeight - rect.top) * 0.1;
-            img.style.transform = `translateY(${offset}px)`;
+    const probe = y + window.innerHeight * 0.4;
+    let activeSection = null;
+    sections.forEach(section => {
+        if (section.offsetTop <= probe) {
+            activeSection = section;
         }
     });
 
-    ticking = false;
+    navLinks.forEach(link => {
+        const isActive = !!activeSection &&
+            link.getAttribute('href') === `#${activeSection.id}`;
+        link.classList.toggle('is-active', isActive);
+    });
 }
 
-window.addEventListener('scroll', () => {
-    if (!ticking) {
-        window.requestAnimationFrame(updateParallax);
-        ticking = true;
-    }
-});
+function requestScrollUpdate() {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    window.requestAnimationFrame(() => {
+        updateScrollUI();
+        scrollTicking = false;
+    });
+}
 
-// ==================== IMAGE HOVER EFFECTS ====================
-const projectCards = document.querySelectorAll('.project-card');
-projectCards.forEach(card => {
-    const img = card.querySelector('.archive-image');
-    if (img) {
-        card.addEventListener('mouseenter', () => {
-            img.style.transform = 'scale(1.05)';
-            img.style.transition = 'transform 0.6s ease';
-        });
-        card.addEventListener('mouseleave', () => {
-            img.style.transform = 'scale(1)';
-        });
-    }
-});
+window.addEventListener('scroll', requestScrollUpdate, { passive: true });
+window.addEventListener('resize', requestScrollUpdate);
+updateScrollUI();
 
-const galleryItems = document.querySelectorAll('.gallery-item');
-galleryItems.forEach(item => {
-    const img = item.querySelector('.archive-image');
-    if (img) {
-        item.addEventListener('mouseenter', () => {
-            img.style.transform = 'scale(1.1)';
-            img.style.transition = 'transform 0.5s ease';
-        });
-        item.addEventListener('mouseleave', () => {
-            img.style.transform = 'scale(1)';
-        });
-    }
-});
-
-// ==================== HEADER SCROLL BEHAVIOR ====================
-let lastScroll = 0;
-const header = document.querySelector('.site-header');
-
-window.addEventListener('scroll', () => {
-    const currentScroll = window.pageYOffset;
-
-    if (currentScroll > 100) {
-        header.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.08)';
-    } else {
-        header.style.boxShadow = 'none';
-    }
-
-    lastScroll = currentScroll;
-});
-
-// ==================== PERFORMANCE: REDUCE MOTION ====================
+// ==================== SCROLL REVEAL ====================
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const revealElements = document.querySelectorAll('.reveal');
 
-if (prefersReducedMotion.matches) {
-    document.querySelectorAll('*').forEach(el => {
-        el.style.animation = 'none';
-        el.style.transition = 'none';
-    });
-}
-
-// ==================== CONSOLE MESSAGE ====================
-console.log('%c👋 欢迎来到我的个人档案！', 'font-size: 20px; font-weight: bold; color: #E8664A;');
-console.log('%c如果你对代码感兴趣，欢迎查看源码 😊', 'font-size: 14px; color: #6D665A;');
-console.log('%cBuilt with taste, code & AI', 'font-size: 12px; color: #C99735; font-style: italic;');
-
-// ==================== LAZY LOADING IMAGES ====================
-if ('IntersectionObserver' in window) {
-    const imageObserver = new IntersectionObserver((entries, observer) => {
+if (!prefersReducedMotion.matches && 'IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                const img = entry.target;
-                if (img.dataset.src) {
-                    img.src = img.dataset.src;
-                    img.removeAttribute('data-src');
-                }
-                observer.unobserve(img);
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
             }
         });
+    }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -8% 0px'
     });
 
-    document.querySelectorAll('img[data-src]').forEach(img => {
-        imageObserver.observe(img);
+    revealElements.forEach(el => revealObserver.observe(el));
+} else {
+    revealElements.forEach(el => el.classList.add('is-visible'));
+}
+
+// Re-run layout-dependent scroll UI after fonts and images settle
+if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(updateScrollUI).catch(() => {});
+}
+window.addEventListener('load', updateScrollUI);
+
+// ==================== WECHAT MODAL ====================
+const modal = document.getElementById('wechatModal');
+const modalOpenBtn = document.getElementById('wechatBtn');
+const modalCloseBtn = modal ? modal.querySelector('.modal-close') : null;
+let lastFocusedElement = null;
+
+function openModal() {
+    if (!modal) return;
+    lastFocusedElement = document.activeElement;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (modalCloseBtn) modalCloseBtn.focus();
+}
+
+function closeModal() {
+    if (!modal || !modal.classList.contains('is-open')) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+    }
+}
+
+if (modalOpenBtn) {
+    modalOpenBtn.addEventListener('click', openModal);
+}
+
+if (modalCloseBtn) {
+    modalCloseBtn.addEventListener('click', closeModal);
+}
+
+if (modal) {
+    modal.addEventListener('click', event => {
+        if (event.target === modal) closeModal();
     });
 }
 
-// ==================== RESIZE HANDLER ====================
-let resizeTimer;
-window.addEventListener('resize', () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => {
-        // Recalculate any position-dependent elements if needed
-        updateParallax();
-    }, 250);
+document.addEventListener('keydown', event => {
+    if (!modal || !modal.classList.contains('is-open')) return;
+
+    if (event.key === 'Escape') {
+        closeModal();
+        return;
+    }
+
+    if (event.key === 'Tab') {
+        const focusable = modal.querySelectorAll(
+            'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        if (!focusable.length) return;
+
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+        }
+    }
 });
+
+// ==================== CONSOLE NOTE ====================
+console.log(
+    '%cEthan — 产品经理',
+    'font-size: 18px; font-weight: 700; color: #c43a1a;'
+);
+console.log(
+    '%c把技术，翻译成体验。',
+    'font-size: 13px; color: #6f6759;'
+);
