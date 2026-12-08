@@ -11,6 +11,7 @@ const translations = {
         navAbout: '关于',
         navJourney: '轨迹',
         navWork: '项目',
+        navContent: '内容',
         navSkills: '能力',
         navContact: '联系',
 
@@ -120,6 +121,7 @@ const translations = {
         navAbout: 'About',
         navJourney: 'Journey',
         navWork: 'Work',
+        navContent: 'Notes',
         navSkills: 'Skills',
         navContact: 'Contact',
 

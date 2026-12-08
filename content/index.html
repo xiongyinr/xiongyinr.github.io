@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>内容 — Ethan</title>
+    <meta name="description" content="Ethan 的内容页，用来收录后续文章、笔记与项目延伸。">
+    <link rel="stylesheet" href="../home/style.css">
+    <style>
+        .notes-page {
+            width: min(100%, 980px);
+            min-height: 100svh;
+            margin: 0 auto;
+            padding: clamp(4.5rem, 11vw, 8.5rem) var(--pad) clamp(4rem, 8vw, 7rem);
+        }
+        .notes-kicker {
+            margin: 0 0 1.4rem;
+            font-family: var(--latin);
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.24em;
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+        .notes-title {
+            margin: 0;
+            font-size: clamp(2.6rem, 7vw, 4.8rem);
+            letter-spacing: -0.04em;
+        }
+        .notes-lead {
+            max-width: 40rem;
+            margin: 1.8rem 0 0;
+            color: var(--muted);
+        }
+        .notes-card {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-top: clamp(3rem, 7vw, 5rem);
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--line);
+        }
+        .notes-card p {
+            margin: 0;
+            color: var(--muted);
+        }
+        .notes-back {
+            flex: 0 0 auto;
+            font-size: 0.76rem;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .notes-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+        code {
+            padding: 0.12em 0.36em;
+            border: 1px solid var(--line-soft);
+            border-radius: 3px;
+            font-size: 0.9em;
+            background: rgba(255, 255, 255, 0.28);
+        }
+        @media (max-width: 600px) {
+            .notes-card {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="notes-page">
+        <p class="notes-kicker">Content / 内容</p>
+        <h1 class="notes-title">这里会放一些<br><em>新的内容</em>。</h1>
+        <p class="notes-lead">
+            这个文件夹留给后续的文章、笔记和项目延伸。把新页面放进
+            <code>content/</code>，再在主页或本页加上链接即可。
+        </p>
+
+        <div class="notes-card">
+            <p>当前还没有内容。</p>
+            <a class="notes-back" href="../home/index.html">← 返回主页</a>
+        </div>
+    </main>
+</body>
+</html>
