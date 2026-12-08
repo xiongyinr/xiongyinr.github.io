@@ -3,463 +3,453 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doula — Open Personal Archive</title>
-    <meta name="description" content="Doula的个人档案。用AI、审美与代码，设计自己的成长系统。">
+    <title>Ethan — 产品经理</title>
+    <meta name="description" content="Ethan 的个人主页。产品经理，在技术与人文的交叉点上，把复杂的技术变成好用的产品。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;600;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
 
-<!-- ==================== HEADER NAVIGATION ==================== -->
-<header class="site-header">
-    <div class="header-left">
-        <span class="header-meta">00 / 2026 · VOL. 01 / ISSUE Nº 26</span>
-    </div>
-    <div class="header-center">
-        <span class="header-meta">FILED UNDER DESIGN · INTELLIGENCE · PRODUCT · AI</span>
-    </div>
-    <div class="header-right">
-        <span class="header-live">●</span>
-        <span class="header-meta">LIVE · V0.4.1</span>
-        <button class="lang-toggle" id="langToggle">
-            <span class="lang-option" data-lang="zh">CN</span>
-            <span class="lang-option" data-lang="en">EN</span>
-        </button>
+<!-- SVG 滤镜：木刻印刷斑驳效果 -->
+<svg width="0" height="0" style="position: absolute;" aria-hidden="true" focusable="false">
+    <defs>
+        <filter id="roughen">
+            <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+            <feGaussianBlur stdDeviation="0.25" />
+        </filter>
+    </defs>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ==================== HEADER ==================== -->
+<header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Ethan — 回到顶部">
+        <span class="brand-name">Ethan</span><span class="brand-dot">.</span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+        <a href="#about" data-i18n="navAbout">关于</a>
+        <a href="#journey" data-i18n="navJourney">轨迹</a>
+        <a href="#work" data-i18n="navWork">项目</a>
+        <a href="#skills" data-i18n="navSkills">能力</a>
+        <a href="#contact" data-i18n="navContact">联系</a>
+    </nav>
+
+    <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" class="lang-option" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
     </div>
 </header>
 
-<!-- ==================== HERO SECTION ==================== -->
-<section class="hero">
-    <div class="hero-container">
-        <div class="hero-left">
-            <p class="hero-label">OPEN PERSONAL ARCHIVE · NO 01</p>
-            <h1 class="hero-title" data-i18n="heroTitle">
-                Designing <em>selfhood</em> with AI, <em>taste</em>, and <em>code</em>.
-            </h1>
-            <p class="hero-intro" data-i18n="heroIntro">
-                Doula 2026 届毕业生，关注 AI 产品、用户研究、数据分析与技术创造,Web3等等,这个世界充满好奇，也充满恐惧。
-            </p>
+<main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+        <div class="hero-watermark" aria-hidden="true">PM</div>
 
-            <div class="hero-terminal-mini">
-                <span class="terminal-mini-prompt">$</span>
-                <span class="terminal-mini-text" data-i18n="terminalMini">whoami → Doula · AI Product · User Research · Data · Web3</span>
+        <div class="hero-grid">
+            <div class="hero-copy">
+                <p class="hero-eyebrow hero-anim">
+                    <span class="status-pulse" aria-hidden="true"></span>
+                    <span data-i18n="heroEyebrow">产品经理 · 2026 届</span>
+                </p>
+
+                <h1 class="hero-title hero-anim" data-i18n="heroTitle">把技术，<br>翻译成<em>体验</em>。</h1>
+
+                <p class="hero-lead hero-anim" data-i18n="heroLead">我是 Ethan，一名即将毕业的产品经理。从大语言模型到计算机视觉，我在技术与人文的交叉点上，把复杂的技术变成好用的产品。</p>
+
+                <div class="hero-actions hero-anim">
+                    <a href="#work" class="btn btn--solid">
+                        <span data-i18n="heroCta1">查看项目</span>
+                        <span class="btn-arrow" aria-hidden="true">↓</span>
+                    </a>
+                    <a href="#about" class="btn btn--ghost">
+                        <span data-i18n="heroCta2">认识我</span>
+                    </a>
+                </div>
+
+                <div class="hero-meta hero-anim">
+                    <span data-i18n="heroMeta1">中国海洋大学</span>
+                    <span class="meta-dot" aria-hidden="true"></span>
+                    <span data-i18n="heroMeta2">地球信息科学与技术</span>
+                </div>
             </div>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="hero-btn hero-btn--primary">View Archive</a>
-                <a href="#contact" class="hero-btn hero-btn--secondary">Contact Me</a>
-            </div>
+            <aside class="dossier hero-anim" aria-label="个人档案">
+                <div class="dossier-head">
+                    <span>PRODUCT DOSSIER</span>
+                    <span>No. 001</span>
+                </div>
 
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <span class="hero-stat-num">31</span>
-                    <span class="hero-stat-label">SKILLS SHIPPABLE</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-num">02</span>
-                    <span class="hero-stat-label">PROJECTS</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-num">20</span>
-                    <span class="hero-stat-label">VISUAL NOTES</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-num">2026</span>
-                    <span class="hero-stat-label">GRADUATE</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="hero-right">
-            <div class="hero-visual">
-                <div class="hero-image-card">
-                    <img src="images/1.png" alt="Visual 01" class="archive-image">
-                    <div class="image-overlay"></div>
-                </div>
-                <div class="hero-process-card">
-                    <div class="process-item">01 / DETECT</div>
-                    <div class="process-item">02 / DISCOVER</div>
-                    <div class="process-item">03 / DESIGN</div>
-                    <div class="process-item">04 / DELIVER</div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="section-footer">
-        <span class="section-page">001 / 008</span>
-    </div>
-</section>
-
-<!-- ==================== ABOUT SECTION ==================== -->
-<section class="about" id="about">
-    <div class="section-header">
-        <span class="section-number">02</span>
-        <span class="section-label-small">ABOUT / PROFILE · NO 02</span>
-    </div>
-
-    <div class="about-container">
-        <div class="about-left">
-            <h2 class="section-title" data-i18n="aboutTitle">
-                <em>Hello!</em> 欢迎来访
-            </h2>
-            <div class="about-text">
-                <div class="about-qa">
-                    <p class="about-q" data-i18n="aboutQ1">Q: 你好！能介绍一下自己吗？</p>
-                    <p class="about-a" data-i18n="aboutA1">A: 你好！我是一名26年应届毕业生，希望用AI探索更多可能,渴望成为一名学者，最近开始接触牢A和Web3</p>
-                </div>
-                <div class="about-qa">
-                    <p class="about-q" data-i18n="aboutQ2">Q: 听起来你很喜欢使用AI解决问题,可以说说为什么吗？</p>
-                    <p class="about-a" data-i18n="aboutA2">A: AI的发展以及基本能够替代大多数行业的内容,并且完成的工作基本可以达到80分,所以让AI作为员工,帮我们创造产品,实现idea是非常好的选择,所以要全面拥抱AI.</p>
-                </div>
-                <div class="about-qa">
-                    <p class="about-q" data-i18n="aboutQ3">Q: 你的核心能力是什么？</p>
-                    <p class="about-a" data-i18n="aboutA3">A: 从大语言模型到计算机视觉，从用户研究到数据分析，我在技术与人文的交叉点上寻找创新的可能性</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="about-right">
-            <div class="about-collage">
-                <div class="about-profile-card">
-                    <img src="头像.jpg" alt="Doula Profile" class="about-avatar">
-                    <div class="profile-label">
-                        <span class="profile-name">PROFILE / DOULA</span>
-                        <span class="profile-tags">AI PRODUCT · USER RESEARCH · DATA</span>
-                        <span class="profile-school">OCEAN UNIVERSITY OF CHINA</span>
+                <dl class="dossier-rows">
+                    <div class="dossier-row">
+                        <dt>NAME</dt>
+                        <dd>Ethan</dd>
                     </div>
+                    <div class="dossier-row">
+                        <dt>ROLE</dt>
+                        <dd data-i18n="dossierRoleValue">产品经理</dd>
+                    </div>
+                    <div class="dossier-row">
+                        <dt>CLASS</dt>
+                        <dd data-i18n="dossierClassValue">2026 届</dd>
+                    </div>
+                    <div class="dossier-row">
+                        <dt>FOCUS</dt>
+                        <dd data-i18n="dossierFocusValue">AI × 数据 × 体验</dd>
+                    </div>
+                    <div class="dossier-row">
+                        <dt>STATUS</dt>
+                        <dd class="dossier-status">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-i18n="dossierStatusValue">寻找机会</span>
+                        </dd>
+                    </div>
+                </dl>
+
+                <div class="dossier-foot">
+                    <span class="barcode" aria-hidden="true"></span>
+                    <span>MADE WITH CURIOSITY</span>
                 </div>
-                <div class="about-art-card">
-                    <img src="images/2.png" alt="Visual 02" class="archive-image">
+
+                <div class="stamp" aria-hidden="true">
+                    <span>OPEN</span>
+                    <span>TO WORK</span>
+                    <span class="stamp-year">2026</span>
                 </div>
+            </aside>
+        </div>
+
+        <div class="hero-foot">
+            <span data-i18n="scrollHint">向下滚动</span>
+            <span class="hero-foot-line" aria-hidden="true"></span>
+            <span>PORTFOLIO · 2026</span>
+        </div>
+    </section>
+
+    <!-- ==================== TICKER ==================== -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span data-i18n="ticker1">用户研究</span>
+                <span data-i18n="ticker2">AI 产品设计</span>
+                <span data-i18n="ticker3">数据分析</span>
+                <span data-i18n="ticker4">大语言模型</span>
+                <span data-i18n="ticker5">计算机视觉</span>
+                <span data-i18n="ticker6">跨团队协作</span>
+                <span data-i18n="ticker7">敏捷交付</span>
+                <span data-i18n="ticker8">Prompt 工程</span>
+            </div>
+            <div class="ticker-group">
+                <span data-i18n="ticker1">用户研究</span>
+                <span data-i18n="ticker2">AI 产品设计</span>
+                <span data-i18n="ticker3">数据分析</span>
+                <span data-i18n="ticker4">大语言模型</span>
+                <span data-i18n="ticker5">计算机视觉</span>
+                <span data-i18n="ticker6">跨团队协作</span>
+                <span data-i18n="ticker7">敏捷交付</span>
+                <span data-i18n="ticker8">Prompt 工程</span>
+            </div>
+            <div class="ticker-group">
+                <span data-i18n="ticker1">用户研究</span>
+                <span data-i18n="ticker2">AI 产品设计</span>
+                <span data-i18n="ticker3">数据分析</span>
+                <span data-i18n="ticker4">大语言模型</span>
+                <span data-i18n="ticker5">计算机视觉</span>
+                <span data-i18n="ticker6">跨团队协作</span>
+                <span data-i18n="ticker7">敏捷交付</span>
+                <span data-i18n="ticker8">Prompt 工程</span>
             </div>
         </div>
     </div>
-    <div class="section-footer">
-        <span class="section-page">002 / 008</span>
-    </div>
-</section>
 
-<!-- ==================== JOURNEY SECTION ==================== -->
-<section class="journey" id="journey">
-    <div class="section-header">
-        <span class="section-number">03</span>
-        <span class="section-label-small">ABOUT / JOURNEY · NO 03</span>
-    </div>
+    <!-- ==================== 01 ABOUT ==================== -->
+    <section class="section about" id="about">
+        <div class="section-inner">
+            <div class="section-head reveal">
+                <span class="section-index">01</span>
+                <div class="section-head-body">
+                    <p class="section-label" data-i18n="aboutLabel">关于 / ABOUT</p>
+                    <h2 class="section-title" data-i18n="aboutHeadline">把自己当作一款<em>产品</em>来迭代</h2>
+                </div>
+            </div>
 
-    <div class="journey-container">
-        <div class="journey-intro">
-            <h2 class="section-title" data-i18n="journeyTitle">
-                我从<em> 哪里来？</em>要去往<em> 何方？</em>
-            </h2>
-            <p class="journey-subtitle" data-i18n="journeySubtitle">
-                不断探索自我边界，寻求一切可能！
-            </p>
-        </div>
+            <div class="about-grid">
+                <div class="about-intro reveal">
+                    <p class="about-lead" data-i18n="aboutLead">26 年应届毕业生，地球信息科学与技术专业。相信 AI 不只是工具，更是这个时代重新定义产品的机会。</p>
 
-        <div class="journey-content-grid">
-            <div class="journey-main">
-                <div class="journey-timeline">
-                    <div class="timeline-line"></div>
-
-                    <div class="journey-milestone">
-                        <div class="milestone-marker">
-                            <span class="milestone-dot"></span>
-                            <span class="milestone-year">2022-2026</span>
+                    <div class="about-facts">
+                        <div class="fact">
+                            <span class="fact-label" data-i18n="fact1Label">届别</span>
+                            <span class="fact-value" data-i18n="fact1Value">2026 届</span>
                         </div>
-                        <div class="milestone-content">
-                            <h3 class="milestone-title" data-i18n="milestone1Title">中国海洋大学 · 地球信息科学与技术</h3>
-                            <p class="milestone-desc" data-i18n="milestone1Desc">学习地球信息科学与技术，接触 GIS、遥感、GPS 等 3S 技术。</p>
+                        <div class="fact">
+                            <span class="fact-label" data-i18n="fact2Label">学校</span>
+                            <span class="fact-value" data-i18n="fact2Value">中国海洋大学</span>
                         </div>
-                    </div>
-
-                    <div class="journey-milestone">
-                        <div class="milestone-marker">
-                            <span class="milestone-dot"></span>
-                            <span class="milestone-year">2026-未来</span>
-                        </div>
-                        <div class="milestone-content">
-                            <h3 class="milestone-title" data-i18n="milestone1Title">探索ing</h3>
-                            <p class="milestone-desc" data-i18n="milestone1Desc">体验 · 创造 · 发现</p>
+                        <div class="fact">
+                            <span class="fact-label" data-i18n="fact3Label">专业</span>
+                            <span class="fact-value" data-i18n="fact3Value">地球信息科学与技术</span>
                         </div>
                     </div>
+                </div>
 
-                </div>
-            </div>
-
-            <div class="journey-visual-column">
-                <div class="journey-image-card">
-                    <img src="images/3.png" alt="Journey Visual 1" class="archive-image">
-                    <span class="image-caption">IMG.003 / EXPLORATION</span>
-                </div>
-                <div class="journey-image-card">
-                    <img src="images/4.png" alt="Journey Visual 2" class="archive-image">
-                    <span class="image-caption">IMG.004 / CREATION</span>
-                </div>
-                <div class="journey-stats">
-                    <div class="journey-stat-item">
-                        <span class="stat-number">4</span>
-                        <span class="stat-label">YEARS</span>
+                <div class="interview reveal" style="--d: 1">
+                    <div class="interview-head">
+                        <span>Q&amp;A</span>
+                        <span data-i18n="interviewTitle">一次自我访谈</span>
                     </div>
-                    <div class="journey-stat-item">
-                        <span class="stat-number">∞</span>
-                        <span class="stat-label">POSSIBILITIES</span>
+
+                    <article class="qa">
+                        <span class="qa-mark">Q1</span>
+                        <div class="qa-body">
+                            <h3 class="qa-q" data-i18n="q1">你好！能介绍一下自己吗？</h3>
+                            <p class="qa-a" data-i18n="a1">你好！我是一名 26 年应届毕业生，希望用 AI 探索更多可能，渴望成为一名学者，最近开始接触牢 A 和 Web3。</p>
+                        </div>
+                    </article>
+
+                    <article class="qa">
+                        <span class="qa-mark">Q2</span>
+                        <div class="qa-body">
+                            <h3 class="qa-q" data-i18n="q2">听起来你很喜欢使用 AI 解决问题，可以说说为什么吗？</h3>
+                            <p class="qa-a" data-i18n="a2">AI 的发展已经基本能够替代大多数行业的内容，并且完成的工作基本可以达到 80 分。所以让 AI 作为员工，帮我们创造产品、实现 idea，是非常好的选择——要全面拥抱 AI。</p>
+                        </div>
+                    </article>
+
+                    <article class="qa">
+                        <span class="qa-mark">Q3</span>
+                        <div class="qa-body">
+                            <h3 class="qa-q" data-i18n="q3">你的核心能力是什么？</h3>
+                            <p class="qa-a" data-i18n="a3">从大语言模型到计算机视觉，从用户研究到数据分析，我在技术与人文的交叉点上寻找创新的可能性。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 02 JOURNEY ==================== -->
+    <section class="section journey" id="journey">
+        <div class="section-inner">
+            <div class="section-head reveal">
+                <span class="section-index">02</span>
+                <div class="section-head-body">
+                    <p class="section-label" data-i18n="journeyLabel">轨迹 / JOURNEY</p>
+                    <h2 class="section-title" data-i18n="journeyHeadline">成长<em>轨迹</em></h2>
+                </div>
+            </div>
+
+            <div class="journey-track">
+                <div class="journey-row reveal">
+                    <div class="journey-year">2022—2026</div>
+                    <div class="journey-body">
+                        <h3 data-i18n="journeyEduTitle">中国海洋大学</h3>
+                        <p class="journey-major" data-i18n="journeyEduMajor">地球信息科学与技术</p>
+                        <p class="journey-desc" data-i18n="journeyEduDesc">系统学习地球信息处理与 3S 技术。</p>
                     </div>
+                    <span class="journey-tag" data-i18n="journeyTag">教育</span>
                 </div>
-            </div>
-        </div>
-    </div>
-    <div class="section-footer">
-        <span class="section-page">003 / 007</span>
-    </div>
-</section>
 
-<!-- ==================== OPINION SECTION ==================== -->
-<section class="opinion">
-    <div class="opinion-layout">
-        <div class="opinion-left">
-            <div class="opinion-label-box">
-                <span class="opinion-number">04</span>
-                <span class="opinion-label">PHILOSOPHY</span>
-            </div>
-            <div class="opinion-visual">
-                <img src="images/5.png" alt="Opinion Visual" class="archive-image">
-                <div class="visual-overlay"></div>
-            </div>
-        </div>
-
-        <div class="opinion-right">
-            <div class="opinion-content">
-                <div class="opinion-quote-mark">"</div>
-                <h2 class="opinion-text" data-i18n="opinionText">
-                    最好的产品<br>是技术与<em>人性</em>的<br>完美结合
-                </h2>
-                <div class="opinion-meta">
-                    <span class="opinion-credit" data-i18n="opinionCredit">— WHAT I BELIEVE</span>
-                    <p class="opinion-explanation" data-i18n="opinionExplanation">
-                        技术是工具，人性是目的。只有当技术真正服务于人的需求、情感和价值时，产品才能超越功能本身，成为连接人与世界的桥梁。
-                    </p>
-                </div>
-                <div class="opinion-decoration">
-                    <div class="deco-line"></div>
-                    <div class="deco-dots">
-                        <span class="deco-dot"></span>
-                        <span class="deco-dot"></span>
-                        <span class="deco-dot"></span>
+                <div class="journey-row journey-row--next reveal" style="--d: 1">
+                    <div class="journey-year">2026 →</div>
+                    <div class="journey-body">
+                        <h3 data-i18n="journeyNextTitle">下一站</h3>
+                        <p class="journey-desc" data-i18n="journeyNextDesc">保持好奇，继续出发。</p>
                     </div>
+                    <span class="journey-tag" data-i18n="journeyNextTag">未来</span>
                 </div>
             </div>
         </div>
-    </div>
-    <div class="section-footer">
-        <span class="section-page">004 / 007</span>
-    </div>
-</section>
+    </section>
 
-<!-- ==================== PROJECTS SECTION ==================== -->
-<section class="projects" id="projects">
-    <div class="section-header">
-        <span class="section-number">05</span>
-        <span class="section-label-small">WORK / PROJECTS · NO 05</span>
-    </div>
-
-    <div class="projects-container">
-        <h2 class="section-title" data-i18n="projectsTitle">精选项目</h2>
-
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-number">01</div>
-                <div class="project-category">SYSTEM</div>
-                <div class="project-image">
-                    <img src="images/6.png" alt="Project 01" class="archive-image">
-                </div>
-                <h3 class="project-title" data-i18n="project1Title">智能量化交易系统</h3>
-                <p class="project-desc" data-i18n="project1Desc">基于深度学习的决策交易系统, 实现选股,择时,策略优化功能。</p>
-                <div class="project-tags">
-                    <span class="project-tag">深度学习</span>
-                    <span class="project-tag">量化交易</span>
-                    <span class="project-tag">策略优化</span>
+    <!-- ==================== 03 WORK ==================== -->
+    <section class="section work" id="work">
+        <div class="section-inner">
+            <div class="section-head reveal">
+                <span class="section-index">03</span>
+                <div class="section-head-body">
+                    <p class="section-label" data-i18n="workLabel">项目 / SELECTED WORK</p>
+                    <h2 class="section-title" data-i18n="workHeadline">做过的一些<em>尝试</em></h2>
                 </div>
             </div>
 
-            <div class="project-card">
-                <div class="project-number">02</div>
-                <div class="project-category">AIGC</div>
-                <div class="project-image">
-                    <img src="images/7.png" alt="Project 02" class="archive-image">
-                </div>
-                <h3 class="project-title" data-i18n="project2Title">SmartTrip</h3>
-                <p class="project-desc" data-i18n="project2Desc">一款智能旅游规划助手APP,你只需要思考-去那,几人,时间, 就可以开始一场说走就走的旅行了。</p>
-                <div class="project-tags">
-                    <span class="project-tag">AI规划</span>
-                    <span class="project-tag">旅游助手</span>
-                    <span class="project-tag">智能推荐</span>
-                </div>
+            <div class="work-grid">
+                <article class="work-card reveal">
+                    <div class="work-ghost" aria-hidden="true">AI</div>
+                    <div class="work-top">
+                        <span class="work-num">01</span>
+                        <span class="work-type">AI</span>
+                    </div>
+                    <h3 class="work-title" data-i18n="work1Title">智能量化交易系统</h3>
+                    <p class="work-desc" data-i18n="work1Desc">基于深度学习的决策交易系统，实现选股、择时、策略优化功能。</p>
+                    <ul class="work-tags">
+                        <li data-i18n="p1t1">深度学习</li>
+                        <li data-i18n="p1t2">量化交易</li>
+                        <li data-i18n="p1t3">策略优化</li>
+                    </ul>
+                </article>
+
+                <article class="work-card reveal" style="--d: 1">
+                    <div class="work-ghost" aria-hidden="true">AIGC</div>
+                    <div class="work-top">
+                        <span class="work-num">02</span>
+                        <span class="work-type">AIGC</span>
+                    </div>
+                    <h3 class="work-title" data-i18n="work2Title">SmartTrip</h3>
+                    <p class="work-desc" data-i18n="work2Desc">一款智能旅游规划助手 APP。你只需要思考去哪、几人、时间，就可以开始一场说走就走的旅行。</p>
+                    <ul class="work-tags">
+                        <li data-i18n="p2t1">AI 规划</li>
+                        <li data-i18n="p2t2">旅游助手</li>
+                        <li data-i18n="p2t3">智能推荐</li>
+                    </ul>
+                </article>
             </div>
         </div>
-    </div>
-    <div class="section-footer">
-        <span class="section-page">005 / 007</span>
-    </div>
-</section>
+    </section>
 
-<!-- ==================== SKILLS SECTION ==================== -->
-<section class="skills" id="skills">
-    <div class="section-header">
-        <span class="section-number">06</span>
-        <span class="section-label-small">CAPABILITIES / SKILLS · NO 06</span>
-    </div>
-
-    <div class="skills-container">
-        <h2 class="section-title" data-i18n="skillsTitle">核心技能矩阵</h2>
-
-        <div class="skills-grid">
-            <div class="skill-card">
-                <div class="skill-number">01</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <circle cx="12" cy="12" r="10"/>
-                        <path d="M12 6v6l4 2"/>
-                    </svg>
+    <!-- ==================== 04 SKILLS ==================== -->
+    <section class="section skills" id="skills">
+        <div class="section-inner">
+            <div class="section-head reveal">
+                <span class="section-index">04</span>
+                <div class="section-head-body">
+                    <p class="section-label" data-i18n="skillsLabel">能力 / CAPABILITIES</p>
+                    <h2 class="section-title" data-i18n="skillsHeadline">我的<em>能力矩阵</em></h2>
                 </div>
-                <h3 class="skill-title" data-i18n="skill1Title">AI产品设计</h3>
-                <p class="skill-desc" data-i18n="skill1Desc">深度理解大语言模型（GPT-4、Claude）、计算机视觉、自然语言处理等前沿技术，将AI能力转化为用户价值</p>
             </div>
 
-            <div class="skill-card">
-                <div class="skill-number">02</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <rect x="3" y="3" width="18" height="18" rx="2"/>
-                        <path d="M3 9h18M9 21V9"/>
-                    </svg>
-                </div>
-                <h3 class="skill-title" data-i18n="skill2Title">数据驱动决策</h3>
-                <p class="skill-desc" data-i18n="skill2Desc">精通SQL、Python数据分析，擅长A/B测试、用户行为分析，用数据指导产品优化</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">03</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
-                    </svg>
-                </div>
-                <h3 class="skill-title" data-i18n="skill3Title">用户体验设计</h3>
-                <p class="skill-desc" data-i18n="skill3Desc">以用户为中心，熟练使用Figma进行原型设计，深入用户研究，打造直观优雅的产品体验</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">04</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-                    </svg>
-                </div>
-                <h3 class="skill-title" data-i18n="skill4Title">敏捷项目管理</h3>
-                <p class="skill-desc" data-i18n="skill4Desc">熟练运用Scrum、看板等敏捷方法论，使用Jira管理项目，通过OKR推动目标达成</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">05</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                        <circle cx="9" cy="7" r="4"/>
-                        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-                    </svg>
-                </div>
-                <h3 class="skill-title" data-i18n="skill5Title">跨团队协作</h3>
-                <p class="skill-desc" data-i18n="skill5Desc">连接技术、设计、运营等多个团队，推动高效协同，确保产品顺利落地</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">06</div>
-                <div class="skill-icon">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <polygon points="12 2 2 7 12 12 22 7 12 2"/>
-                        <polyline points="2 17 12 22 22 17"/>
-                        <polyline points="2 12 12 17 22 12"/>
-                    </svg>
-                </div>
-                <h3 class="skill-title" data-i18n="skill6Title">创新与战略</h3>
-                <p class="skill-desc" data-i18n="skill6Desc">持续关注AI前沿动态，探索产品创新机会，平衡用户价值与商业目标</p>
+            <div class="skills-grid">
+                <article class="skill reveal">
+                    <span class="skill-num">01</span>
+                    <h3 data-i18n="skill1Title">AI 产品设计</h3>
+                    <p data-i18n="skill1Desc">深度理解大语言模型（GPT-4、Claude）、计算机视觉、自然语言处理等前沿技术，将 AI 能力转化为用户价值。</p>
+                </article>
+                <article class="skill reveal" style="--d: 1">
+                    <span class="skill-num">02</span>
+                    <h3 data-i18n="skill2Title">数据驱动决策</h3>
+                    <p data-i18n="skill2Desc">精通 SQL、Python 数据分析，擅长 A/B 测试、用户行为分析，用数据指导产品优化。</p>
+                </article>
+                <article class="skill reveal" style="--d: 2">
+                    <span class="skill-num">03</span>
+                    <h3 data-i18n="skill3Title">用户体验设计</h3>
+                    <p data-i18n="skill3Desc">以用户为中心，熟练使用 Figma 进行原型设计，深入用户研究，打造直观优雅的产品体验。</p>
+                </article>
+                <article class="skill reveal">
+                    <span class="skill-num">04</span>
+                    <h3 data-i18n="skill4Title">敏捷项目管理</h3>
+                    <p data-i18n="skill4Desc">熟练运用 Scrum、看板等敏捷方法论，使用 Jira 管理项目，通过 OKR 推动目标达成。</p>
+                </article>
+                <article class="skill reveal" style="--d: 1">
+                    <span class="skill-num">05</span>
+                    <h3 data-i18n="skill5Title">跨团队协作</h3>
+                    <p data-i18n="skill5Desc">连接技术、设计、运营等多个团队，推动高效协同，确保产品顺利落地。</p>
+                </article>
+                <article class="skill reveal" style="--d: 2">
+                    <span class="skill-num">06</span>
+                    <h3 data-i18n="skill6Title">创新与战略</h3>
+                    <p data-i18n="skill6Desc">持续关注 AI 前沿动态，探索产品创新机会，平衡用户价值与商业目标。</p>
+                </article>
             </div>
         </div>
+    </section>
 
-        <div class="skills-decoration">
-            <img src="images/10.png" alt="Decoration" class="archive-image">
-        </div>
-    </div>
-    <div class="section-footer">
-        <span class="section-page">006 / 007</span>
-    </div>
-</section>
-
-<!-- ==================== CONTACT SECTION ==================== -->
-<section class="contact" id="contact">
-    <div class="section-header">
-        <span class="section-number">07</span>
-        <span class="section-label-small">CONNECT / CONTACT · NO 07</span>
-    </div>
-
-    <div class="contact-container">
-        <h2 class="contact-title" data-i18n="contactTitle">Say Hi</h2>
-        <p class="contact-subtitle" data-i18n="contactSubtitle">很高兴认识你！</p>
-
-        <div class="contact-links">
-            <a href="mailto:xiongyinr@163.com" class="contact-link">
-                <span class="contact-link-label">EMAIL</span>
-                <span class="contact-link-value">xiongyinr@163.com</span>
-            </a>
-            <a href="https://www.xionyin.site" target="_blank" rel="noopener" class="contact-link">
-                <span class="contact-link-label">BLOG</span>
-                <span class="contact-link-value">www.xionyin.site</span>
-            </a>
-            <a href="#" class="contact-link" id="wechatBtn">
-                <span class="contact-link-label">WECHAT</span>
-                <span class="contact-link-value">公众号</span>
-            </a>
-            <a href="https://github.com/xiongyinr" target="_blank" rel="noopener" class="contact-link">
-                <span class="contact-link-label">GITHUB</span>
-                <span class="contact-link-value">github.com/xiongyinr</span>
-            </a>
+    <!-- ==================== 05 BELIEF ==================== -->
+    <section class="belief" id="belief">
+        <div class="belief-meta">
+            <span class="belief-num">05</span>
+            <span class="belief-label" data-i18n="beliefSide">WHAT I BELIEVE</span>
         </div>
 
-        <div class="contact-quote">
-            <p data-i18n="contactQuote">"Stay hungry, stay foolish."</p>
-            <span class="contact-quote-author">— Steve Jobs</span>
+        <div class="belief-inner">
+            <span class="belief-star" aria-hidden="true">✳</span>
+            <p class="belief-quote reveal" data-i18n="beliefQuote">最好的产品<br>是技术与人性的完美结合</p>
+            <span class="belief-deco reveal" style="--d: 1" data-i18n="beliefDeco">— what I believe</span>
         </div>
-    </div>
 
-    <div class="contact-bg">
-        <img src="images/20.png" alt="Contact Background" class="archive-image">
-    </div>
+        <span class="belief-side" aria-hidden="true">TECH × HUMAN</span>
+    </section>
 
-    <div class="section-footer">
-        <span class="section-page">007 / 007</span>
-    </div>
-</section>
+    <!-- ==================== 06 CONTACT ==================== -->
+    <section class="section contact" id="contact">
+        <div class="section-inner">
+            <div class="section-head reveal">
+                <span class="section-index">06</span>
+                <div class="section-head-body">
+                    <p class="section-label" data-i18n="contactLabel">联系 / CONTACT</p>
+                    <h2 class="section-title contact-title" data-i18n="contactTitle">Say <em>Hi.</em></h2>
+                    <p class="contact-sub" data-i18n="contactSub">期待与你一起探索 AI 的无限可能。</p>
+                </div>
+            </div>
 
-<!-- ==================== FOOTER ==================== -->
+            <div class="contact-grid">
+                <div class="contact-aside reveal">
+                    <p class="contact-note" data-i18n="contactNote">如果你也在思考 AI 能带来什么，或者只是想聊聊产品与想法，欢迎来信。</p>
+                    <p class="contact-quote" data-i18n="contactQuote">"Stay hungry, stay foolish."<br>— Steve Jobs</p>
+                </div>
+
+                <ul class="contact-list reveal" style="--d: 1">
+                    <li>
+                        <a class="contact-row" href="mailto:xiongyinr@163.com">
+                            <span class="c-num">01</span>
+                            <span class="c-label" data-i18n="contactEmailLabel">邮箱</span>
+                            <span class="c-value">xiongyinr@163.com</span>
+                            <span class="c-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact-row" href="https://www.xionyin.site" target="_blank" rel="noopener">
+                            <span class="c-num">02</span>
+                            <span class="c-label" data-i18n="contactBlogLabel">博客</span>
+                            <span class="c-value">xionyin.site</span>
+                            <span class="c-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <button class="contact-row" type="button" id="wechatBtn">
+                            <span class="c-num">03</span>
+                            <span class="c-label" data-i18n="contactWechatLabel">公众号</span>
+                            <span class="c-value" data-i18n="contactWechatValue">扫码关注</span>
+                            <span class="c-arrow" aria-hidden="true">→</span>
+                        </button>
+                    </li>
+                    <li>
+                        <a class="contact-row" href="https://github.com/xiongyinr" target="_blank" rel="noopener">
+                            <span class="c-num">04</span>
+                            <span class="c-label">GitHub</span>
+                            <span class="c-value">@xiongyinr</span>
+                            <span class="c-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+
 <footer class="site-footer">
-    <div class="footer-content">
-        <span class="footer-text" data-i18n="footer">© 2026 Doula · Built with taste, code & AI</span>
-        <span class="footer-meta">LAST UPDATED: 2026.05.07 · VERSION 0.4.1 · BEIJING TIME</span>
-    </div>
+    <span class="footer-brand">Ethan<span class="brand-dot">.</span></span>
+    <span class="footer-copy" data-i18n="footer">© 2026 Ethan · Built with passion &amp; AI</span>
+    <a class="footer-top" href="#top">
+        <span data-i18n="footerTop">回到顶部</span>
+        <span aria-hidden="true">↑</span>
+    </a>
 </footer>
 
-<!-- ==================== WECHAT MODAL ==================== -->
-<div class="wechat-modal" id="wechatModal">
-    <div class="wechat-modal-content">
-        <span class="wechat-modal-close">&times;</span>
-        <h3 data-i18n="wechatModalTitle">关注我的公众号</h3>
-        <div class="wechat-qr">
-            <img src="公众号.png" alt="公众号二维码" class="wechat-qr-img">
+<!-- ==================== 公众号二维码弹窗 ==================== -->
+<div class="modal" id="wechatModal" role="dialog" aria-modal="true" aria-labelledby="wechatTitle" aria-hidden="true">
+    <div class="modal-card">
+        <button class="modal-close" type="button" aria-label="关闭 / Close">&times;</button>
+        <p class="modal-kicker">WECHAT OFFICIAL ACCOUNT</p>
+        <h3 id="wechatTitle" data-i18n="modalTitle">关注我的公众号</h3>
+        <div class="modal-qr">
+            <img src="公众号.png" alt="公众号二维码" loading="lazy">
         </div>
-        <p class="wechat-hint" data-i18n="wechatHint">扫码关注我的公众号</p>
+        <p class="modal-desc" data-i18n="modalDesc">扫码关注，一起聊聊 AI 与产品。</p>
     </div>
 </div>
 
